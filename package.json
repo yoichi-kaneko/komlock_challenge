@@ -1,0 +1,28 @@
+{
+  "name": "komlock_challenge",
+  "version": "1.0.0",
+  "description": "**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "generate:tree": "npx ts-node script/generate-merkle.ts",
+    "deploy:KomlockLogoAirdrop": "npx ts-node script/deploy-KomlockLogoAirdrop.ts",
+    "claim:KomlockLogoAirdrop": "ts-node script/Claim.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.15.0"
+  }
+}

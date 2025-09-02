@@ -1,0 +1,10 @@
+{
+  "name": "Komlock lab Logo",
+  "description": "Official Komlock lab logo NFT for the coding challenge.",
+  "image": "ipfs://<CID>/komlock-logo.png",
+  "external_url": "https://komlock.com",
+  "attributes": [
+    { "trait_type": "Edition", "value": "Challenge" },
+    { "trait_type": "Project", "value": "Merkle Claim" }
+  ]
+}
